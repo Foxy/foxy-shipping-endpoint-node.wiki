@@ -1,5 +1,3 @@
-# Running the Foxy Custom Shipping Endpoint on AWS Lambda
-
 AWS Lambda is a low-cost compute service - that allows you to run code in response to events, but with the benefits of Amazon's scalability. For most stores, the free tier provided by Lambda would exceed your requirements, but even if not, it's incredibly cheap. As an example, your store would have to do over 1 million shipping requests in a given month before you broke through the free tier limits. On the other end of the scale, if your shipping endpoint was hit 10 million times in a month, your costs for Lambda would be around US$1.80. 
 
 This set up also makes use of Amazon's API Gateway service which is priced based on the number of requests it receives and the size of the response it sends. If your store had 1 million shipping requests in a month, it would cost you around USD$3.55 (but would also fall under the free tier for the first 12 months). To use the same 10 million request in a month as above, the API Gateway would cost you just over $35.
