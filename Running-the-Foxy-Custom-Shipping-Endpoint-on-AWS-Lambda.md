@@ -7,7 +7,7 @@ This set up also makes use of Amazon's API Gateway service which is priced based
 Create a folder and make a new file called `index.js` and paste the following:
 
 ```js
-var ShippingResponse = require('foxy-shipping-response');
+var ShippingResponse = require('foxy-shipping-endpoint');
 
 exports.handler = function (event, context) {
   var cart_details = event.body;
